@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SegurVision S.A.S. - Seguridad Inteligente para tu Tranquilidad</title>
+   <link rel="stylesheet" href="style.css">
+   <style>
+       .carousel-container {
+           overflow-x: auto;
+           scroll-snap-type: x mandatory;
+           scroll-behavior: smooth; /* Desplazamiento suave */
+           -webkit-overflow-scrolling: touch; /* Para un desplazamiento suave en iOS */
+           scrollbar-width: none; /* Oculta la barra de desplazamiento en Firefox */
+       }
+       .carousel-container::-webkit-scrollbar {
+           display: none; /* Oculta la barra de desplazamiento en Chrome, Safari y Opera */
+       }
+       .carousel-grid {
+           display: flex;
+           flex-wrap: nowrap;
+           padding-bottom: 1.5rem;
+       }
+       .carousel-slide {
+           flex: 0 0 100%;
+           scroll-snap-align: start;
+           display: grid;
+           grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+           /* Ya no necesitamos definir filas, se ajustará automáticamente */
+           gap: 1.5rem;
+           padding: 0 1rem; /* Espacio a los lados del slide */
+       }
+   </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-icon">🦉</span>
+                <span>SegurVision</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#innovacion">Innovación</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#valor">Propuesta</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>SegurVision S.A.S.</h1>
+                <p class="hero-tagline">Tu Seguridad, Nuestra Misión</p>
+                <p>Brindamos tranquilidad y protección mediante sistemas de videovigilancia inteligentes con tecnología de vanguardia, mantenimiento preventivo y soporte técnico 24/7.</p>
+                <div class="cta-buttons">
+                    <a href="#contacto" class="cta-button">Solicitar Cotización</a>
+                    <a href="#servicios" class="cta-button cta-button-secondary">Conocer Más</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="mascot">🦉</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">90,000+</div>
+                <div class="stat-label">Clientes Potenciales</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10%</div>
+                <div class="stat-label">Crecimiento Anual</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Soporte Técnico</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Garantía de Servicio</div>
+            </div>
+        </div>
+    </div>
+
+
+    <section class="photo-carousel-section">
+        <div class="photo-carousel">
+            <div class="photo-carousel-slides">
+                <div class="photo-carousel-slide">
+                    <img src="img/img1.jpeg" alt="Imagen de seguridad 1">
+                </div>
+                <div class="photo-carousel-slide">
+                    <img src="img/img2.jpeg" alt="Imagen de seguridad 2">
+                </div>
+                <div class="photo-carousel-slide">
+                    <img src="img/img3.jpeg" alt="Imagen de seguridad 3">
+                </div>
+                <div class="photo-carousel-slide">
+                    <img src="img/img4.jpeg" alt="Imagen de seguridad 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="innovacion" class="section innovation-section">
+        <h2 class="section-title">Nuestra Innovación Tecnológica</h2>
+        <p class="section-subtitle">Lo que nos hace diferentes en el mercado de seguridad electrónica</p>
+        <div class="carousel-wrapper">
+            <button class="carousel-button prev" data-carousel="innovacion-carousel">‹</button>
+            <div class="carousel-container" id="innovacion-carousel">
+                <div class="carousel-grid">
+                    <div class="carousel-slide">
+                         <div class="innovation-card">
+                             <div class="innovation-icon">🤖</div>
+                             <h3>Analítica de Video Avanzada</h3>
+                             <p>Cámaras inteligentes con detección de movimiento, reconocimiento facial y de placas vehiculares para máxima seguridad.</p>
+                         </div>
+                         <div class="innovation-card">
+                             <div class="innovation-icon">🔧</div>
+                             <h3>Mantenimiento Predictivo IoT</h3>
+                             <p>Sensores que detectan fallas en cámaras o DVR antes de que ocurran, garantizando operación continua sin interrupciones.</p>
+                         </div>
+                    </div>
+                    <div class="carousel-slide">
+                         <div class="innovation-card">
+                             <div class="innovation-icon">☁️</div>
+                             <h3>Almacenamiento en la Nube</h3>
+                             <p>Respaldo automático de grabaciones con acceso remoto desde cualquier dispositivo, en cualquier momento y lugar.</p>
+                         </div>
+                         <div class="innovation-card">
+                             <div class="innovation-icon">📱</div>
+                             <h3>Monitoreo Móvil</h3>
+                             <p>Aplicación móvil intuitiva para visualización en tiempo real, notificaciones instantáneas y control total de tu sistema.</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-button next" data-carousel="innovacion-carousel">›</button>
+        </div>
+    </section>
+
+    <section id="servicios" class="section">
+        <h2 class="section-title">Servicios Integrales</h2>
+        <p class="section-subtitle">Soluciones completas para tu seguridad y tranquilidad</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Asesoría Personalizada</h3>
+                <p>Evaluación de necesidades específicas y diseño de soluciones a medida para cada cliente.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📹</div>
+                <h3>Instalación Profesional</h3>
+                <p>Instalación certificada de cámaras analógicas e IP, DVR y sistemas de almacenamiento completos.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Mantenimiento Garantizado</h3>
+                <p>Planes preventivos y correctivos con contratos anuales y revisiones periódicas programadas.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛡️</div>
+                <h3>Soporte Técnico 24/7</h3>
+                <p>Equipo especializado disponible las 24 horas para resolver cualquier incidencia de forma inmediata.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Integración de Sistemas</h3>
+                <p>Conexión con sistemas de domótica, alarmas y control de accesos para seguridad integral.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Reportes y Analítica</h3>
+                <p>Informes detallados de actividad, incidencias y estadísticas de uso de tu sistema de seguridad.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="ods-section">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 class="section-title" style="color: white;">Comprometidos con el Desarrollo Sostenible</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Contribuimos activamente a los Objetivos de Desarrollo Sostenible de la ONU</p>
+            <div class="ods-grid">
+                <div class="ods-card">
+                    <div class="ods-number">ODS 8</div>
+                    <h3>Trabajo Decente</h3>
+                    <p>Generamos empleo formal para técnicos especializados con capacitación constante en nuevas tecnologías.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-number">ODS 9</div>
+                    <h3>Innovación</h3>
+                    <p>Promovemos infraestructuras seguras mediante tecnología de videovigilancia avanzada y analítica inteligente.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-number">ODS 11</div>
+                    <h3>Ciudades Sostenibles</h3>
+                    <p>Contribuimos a la seguridad ciudadana en comunidades, empresas e instituciones educativas.</p>
+                </div>
+                <div class="ods-card">
+                    <div class="ods-number">ODS 16</div>
+                    <h3>Paz y Justicia</h3>
+                    <p>Aportamos a la prevención del delito con sistemas confiables que fortalecen la seguridad comunitaria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section competition-section">
+        <h2 class="section-title">Ventaja Competitiva</h2>
+        <p class="section-subtitle">Por qué elegirnos sobre la competencia</p>
+        <div class="competition-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th class="highlight">SegurVision S.A.S.</th>
+                        <th>Empresa A (Tradicional)</th>
+                        <th>Empresa B (CCTV Express)</th>
+                        <th>Empresa C (SmartCam)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Tecnología</strong></td>
+                        <td class="highlight">Cámaras IP + IoT + Analítica IA</td>
+                        <td>Tecnología estándar</td>
+                        <td>Equipos básicos</td>
+                        <td>Alta tecnología</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Soporte</strong></td>
+                        <td class="highlight">24/7 Especializado</td>
+                        <td>Horario laboral</td>
+                        <td>Sin soporte postventa</td>
+                        <td>Solo estratos altos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mantenimiento</strong></td>
+                        <td class="highlight">Predictivo + Preventivo</td>
+                        <td>Solo correctivo</td>
+                        <td>No incluido</td>
+                        <td>Costo adicional alto</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Precio</strong></td>
+                        <td class="highlight">Competitivo + Planes flexibles</td>
+                        <td>Alto</td>
+                        <td>Bajo</td>
+                        <td>Premium</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Segmento</strong></td>
+                        <td class="highlight">Hogares + Empresas + Instituciones</td>
+                        <td>Solo empresas</td>
+                        <td>Básico residencial</td>
+                        <td>Solo estratos 5-6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="valor" class="section value-section">
+        <h2 class="section-title">Propuesta de Valor</h2>
+        <p class="section-subtitle">Resolvemos frustraciones y creamos tranquilidad</p>
+        <div class="value-grid">
+            <div class="value-column">
+                <h3>❌ Lo que Eliminamos</h3>
+                <ul class="value-list">
+                    <li><strong>Inseguridad constante:</strong> Protección 24/7 con monitoreo en tiempo real</li>
+                    <li><strong>Pérdidas por robos:</strong> Sistemas de vigilancia que previenen y evidencian delitos</li>
+                    <li><strong>Equipos obsoletos:</strong> Tecnología de última generación con actualizaciones continuas</li>
+                    <li><strong>Fallas sin solución:</strong> Mantenimiento predictivo que anticipa problemas</li>
+                    <li><strong>Múltiples proveedores:</strong> Solución integral con un solo aliado confiable</li>
+                </ul>
+            </div>
+            <div class="value-column">
+                <h3>✅ Lo que Creamos</h3>
+                <ul class="value-list">
+                    <li><strong>Tranquilidad total:</strong> Duerme seguro sabiendo que tu hogar está protegido</li>
+                    <li><strong>Evidencia confiable:</strong> Respaldo audiovisual para procesos legales si es necesario</li>
+                    <li><strong>Control remoto:</strong> Monitorea desde tu celular en cualquier momento y lugar</li>
+                    <li><strong>Ahorro a largo plazo:</strong> Prevención de pérdidas y mantenimiento eficiente</li>
+                    <li><strong>Prestigio y seguridad:</strong> Comunidades y empresas más seguras y valoradas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="cta-final">
+        <h2>¿Listo para Proteger lo que Más Valoras?</h2>
+        <p>Solicita una asesoría gratuita y descubre la solución de seguridad perfecta para ti</p>
+        <a href="mailto:contacto@segurvision.com.co" class="cta-button">Solicitar Cotización Ahora</a>
+        <div class="contact-info">
+            <div class="contact-item">
+                <span>📍</span>
+                <span>Bogotá, Colombia</span>
+            </div>
+            <div class="contact-item">
+                <span>📞</span>
+                <span>+57 300 123 4567</span>
+            </div>
+            <div class="contact-item">
+                <span>✉️</span>
+                <span>contacto@segurvision.com.co</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="formulario-contacto" class="section contact-form-section">
+        <div class="contact-form-container">
+            <div class="contact-form-info">
+                <h3>Inicia la Conversación</h3>
+                <p>Estamos listos para escucharte. Dinos qué necesitas y te ofreceremos una solución a la medida. Tu tranquilidad es nuestra prioridad.</p>
+                <div class="contact-info-form">
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <span>+57 300 123 4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <span>contacto@segurvision.com.co</span>
+                    </div>
+                </div>
+            </div>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" required placeholder=" ">
+                    <label for="name">Nombre Completo</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" required placeholder=" ">
+                    <label for="email">Correo Electrónico</label>
+                </div>
+                <textarea name="message" id="message" rows="4" required placeholder=" "></textarea>
+                <label for="message" class="textarea-label">¿Cómo podemos ayudarte?</label>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer>
+        <p><strong>SegurVision S.A.S.</strong> - Seguridad Inteligente para tu Tranquilidad</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">Certificados ante la Superintendencia de Vigilancia y Seguridad Privada</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">&copy; 2025 Todos los derechos reservados | CIIU 4321</p>
+    </footer>
+    <script>
+        // Lógica para el carrusel de innovación
+        document.querySelectorAll('.carousel-button').forEach(button => {
+            button.addEventListener('click', () => {
+                const carouselContainer = document.getElementById(button.dataset.carousel);
+                const slideWidth = carouselContainer.querySelector('.carousel-slide').offsetWidth;
+                const scrollAmount = button.classList.contains('prev') ? -slideWidth : slideWidth;
+                carouselContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            });
+        });
+
+        // Lógica para el carrusel de fotos automático
+        const photoSlides = document.querySelector('.photo-carousel-slides');
+        if (photoSlides) {
+            const slideCount = photoSlides.children.length;
+            let currentIndex = 0;
+            setInterval(() => {
+                currentIndex = (currentIndex + 1) % slideCount;
+                const offset = currentIndex * 100;
+                photoSlides.style.transform = `translateX(-${offset}%)`;
+            }, 3000); // Cambia cada 3 segundos
+        }
+    </script>
+    
+</body>
+</html>
